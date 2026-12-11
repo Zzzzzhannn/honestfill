@@ -9,3 +9,5 @@ __pycache__/
 *secret*
 *credential*
 .DS_Store
+# demo video render (large binary, uploaded separately)
+demo/

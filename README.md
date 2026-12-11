@@ -26,7 +26,7 @@ Three things in that table are worth more than the headline:
 
 1. **Horizon decides which bias kills you.** Hold for a week with no stop and survivorship is worth $118.90 of imaginary expectancy per $100 trade — the naive backtest is six trades in the six pools that survived, one of which mooned. Scalp for 48 hours with a tight stop and the dead pools actually *helped* (+$2.63): they were volatile before they died, and a stop-loss truncates the death. We show that row rather than hiding it, because a tool that only reports the bias in the direction you expected is doing the same thing it accuses backtests of.
 2. **Execution is the tax nobody budgets.** Fees plus constant-product price impact cost $3.52–$5.81 per $100 trade in every row — 3.5–5.8% of notional, per round trip, in pools whose median reserve is $1,289. At $2,000 an order the swing strategy's expectancy falls from −0.50% to **−36.05% of the order**. A backtest that does not state its size has not stated its result.
-3. **None of these strategies has a proven edge, and the tool says so.** The swing's honest 95% bootstrap interval is −$13.58 … +$13.07 per trade over 65 trades: indistinguishable from coin flips with fees. Buy-and-hold is the only row whose interval (−$83.98 … −$10.65) excludes zero — in the wrong direction.
+3. **None of these strategies has a proven edge, and the tool says so.** The swing's honest 95% bootstrap interval is −$13.57 … +$13.07 per trade over 65 trades: indistinguishable from coin flips with fees. Buy-and-hold is the only row whose interval (−$83.98 … −$10.65) excludes zero — in the wrong direction.
 
 ![Horizon table and equity curves](assets/02-horizon-and-equity.png)
 
